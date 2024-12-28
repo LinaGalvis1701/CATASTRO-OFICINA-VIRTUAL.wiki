@@ -3,6 +3,6 @@
 * EPC002 - [Mutaciones 3, 4 y 5](./Épica-EPC002)
 * EPC003 - [Terrirorial](./Épica-EPC003)
 ## Historias de usuario
-* HU001 [Cambio de propietario](./HistoriasUsuario)
-* HU002 [Actualización de datos propietario](./HistoriasUsuario)
+* HU001 [Cambio de propietario](./HU001)
+* HU002 [Actualización de datos propietario](./HU002)
 ## Mockups
