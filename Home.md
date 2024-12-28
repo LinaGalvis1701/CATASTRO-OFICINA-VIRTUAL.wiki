@@ -1,8 +1,8 @@
 ## Épicas
-EPC001 - [Mutaciones 1 y 5](./Epicas/EPC001)
-EPC002 - [Mutaciones 3, 4 y 5](./Epicas/EPC002)
-EPC003 - [Terrirorial](./Epicas/EPC003)
+* EPC001 - [Mutaciones 1 y 5](./Epicas/EPC001)
+* EPC002 - [Mutaciones 3, 4 y 5](./Epicas/EPC002)
+* EPC003 - [Terrirorial](./Epicas/EPC003)
 ## Historias de usuario
-HU001 [Cambio de propietario](./HistoriasUsuario)
-HU002 [Actualización de datos propietario](./HistoriasUsuario)
+* HU001 [Cambio de propietario](./HistoriasUsuario)
+* HU002 [Actualización de datos propietario](./HistoriasUsuario)
 ## Mockups
