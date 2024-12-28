@@ -1,5 +1,5 @@
 # Épicas
-## EPC001 - [Mutaciones 1 y 5]//(./EPC001)
+## EPC001 - [Mutaciones 1 y 5]
 | Identificador | EPC001 |
 |---------------|--------|
 | **Nombre**    | Mutaciones 1 y 5 |
