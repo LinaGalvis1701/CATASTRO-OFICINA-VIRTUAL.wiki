@@ -1,6 +1,6 @@
 ## Épicas
 * EPC001 - [Mutaciones 1 y 5](./EPC001)
-* EPC002 - [Mutaciones 3, 4 y 5](./EPC002)
+* EPC002 - [Mutaciones 2, 3 y 4](./EPC002)
 * EPC003 - [Terrirorial](./EPC003)
 
 ***
