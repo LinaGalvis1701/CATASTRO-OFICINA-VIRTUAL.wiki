@@ -14,3 +14,4 @@
 ***
 
 ## Mockups
+* MOCK-HU3001 [Consultar asignaciones de Ficha lote](./MOCK-HU3001)
