@@ -9,6 +9,7 @@
 * HU001 [Compraventas Registrada](./HU001)
 * HU002 [Cambio de Datos de Propietario, Poseedor y/o Ocupante](./HU002)
 * HU003 [Rectificación Datos de Propietario - Poseedor y/o Ocupante](./HU003)
+* HU3001 [Consultar asignaciones de Ficha lote](./HU3001)
 
 ***
 
